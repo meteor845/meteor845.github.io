@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精冻影业_影视制作发行公司_精冻影业原创内容出品</title>
+<meta name="description" content="精冻影业是专注影视投资、原创剧集开发与影视发行的内容公司，旗下精冻影业厂牌聚焦现实题材与类型片创作，为观众提供优质影视作品。">
+<meta name="keywords" content="精冻影业,影视制作发行,原创剧集,影视投资,类型片">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#1b4d5c;
+  --main-deep:#123742;
+  --accent:#e0703a;
+  --accent-soft:#f6e3d7;
+  --ink:#1c2529;
+  --muted:#5a6a70;
+  --line:#dfe6e8;
+  --bg:#f6f8f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,55,66,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{margin:0 0 .6em;line-height:1.3;letter-spacing:.5px}
+h1{font-size:clamp(1.7rem,4vw,2.6rem)}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.section{padding:clamp(48px,7vw,86px) 0}
+.section-alt{background:#eef3f4}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:var(--accent);text-transform:uppercase;font-weight:700;margin-bottom:.7em;
+}
+.lead{color:var(--muted);max-width:62ch}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,248,248,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;padding:12px 0;
+}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.18rem;color:var(--main-deep)}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--main),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;letter-spacing:0;
+}
+.nav-links{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:8px 12px;border-radius:8px;font-size:.92rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e2ecee;color:var(--main-deep);outline:none}
+.menu-btn{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:8px 12px;font-size:.9rem;color:var(--main-deep);cursor:pointer;
+}
+.menu-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#123742 0%,#1b4d5c 52%,#2a6b7a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,112,58,.34),transparent 46%);
+  pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:2;padding:clamp(56px,8vw,104px) 0 clamp(56px,7vw,88px)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{color:#fff}
+.hero p.lead{color:#d7e6e9;font-size:1.03rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 28px}
+.hero-tags span{
+  font-size:.82rem;padding:6px 13px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.34);color:#eaf3f4;background:rgba(255,255,255,.07);
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-block;padding:12px 24px;border-radius:10px;font-weight:600;
+  font-size:.95rem;transition:transform .2s,background .2s,color .2s,border-color .2s;
+  border:1px solid transparent;cursor:pointer;
+}
+.btn-main{background:var(--accent);color:#fff}
+.btn-main:hover,.btn-main:focus-visible{background:#c85c2a;transform:translateY(-2px);outline:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.12);outline:none}
+.hero-visual{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.2)}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:clamp(30px,4vw,48px)}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:16px 18px}
+.stat b{display:block;font-size:1.5rem;color:#fff;letter-spacing:.5px}
+.stat small{color:#c6dade;font-size:.8rem;letter-spacing:.06em}
+
+/* generic cards */
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 6px rgba(18,55,66,.04);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8d8dc}
+.card:focus-within{box-shadow:var(--shadow);border-color:var(--accent)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:20px 22px 24px}
+.tagline{font-size:.75rem;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:.5em;display:block}
+.card h3 a:hover{color:var(--accent)}
+.card p{font-size:.93rem;color:var(--muted);margin-bottom:0}
+
+/* film table/list */
+.film-list{display:grid;gap:16px}
+.film{
+  display:grid;grid-template-columns:96px 1fr auto;gap:18px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;
+  transition:border-color .2s,box-shadow .2s;
+}
+.film:hover{border-color:#c8d8dc;box-shadow:0 6px 18px rgba(18,55,66,.06)}
+.film .year{
+  font-weight:800;color:var(--main);font-size:1.05rem;letter-spacing:.06em;
+  border-right:2px solid var(--accent-soft);padding-right:10px;
+}
+.film h3{font-size:1.02rem;margin-bottom:.2em}
+.film p{font-size:.88rem;color:var(--muted);margin:0}
+.film .kind{font-size:.78rem;color:var(--main-deep);background:#eaf1f2;padding:5px 12px;border-radius:999px;white-space:nowrap}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:8px 16px;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-deep)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,54px);align-items:center}
+.split img{border-radius:16px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.split ul{padding-left:1.1em;color:var(--muted);font-size:.95rem}
+.split ul li{margin-bottom:.5em}
+
+/* quote */
+.quote{
+  background:#fff;border-left:5px solid var(--accent);border-radius:0 14px 14px 0;
+  padding:26px 30px;box-shadow:0 4px 16px rgba(18,55,66,.06);
+}
+.quote p{font-size:1.02rem;color:var(--main-deep);margin-bottom:.6em}
+.quote cite{font-style:normal;font-size:.85rem;color:var(--muted)}
+
+/* faq */
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;
+  color:var(--ink);padding:18px 0;cursor:pointer;display:flex;justify-content:space-between;
+  gap:16px;align-items:center;
+}
+.faq-q:hover{color:var(--accent)}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.faq-q .ico{flex:0 0 auto;color:var(--accent);font-size:1.3rem;transition:transform .25s;line-height:1}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{color:var(--muted);font-size:.94rem;padding-bottom:18px;margin:0}
+
+/* actions */
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:8px 16px;border-radius:999px;font-size:.85rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:6px;transition:all .2s;
+}
+.act:hover{border-color:var(--main);color:var(--main-deep)}
+.act:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.act.liked{background:#fdece4;border-color:var(--accent);color:#b34a1d}
+.act.saved{background:#e8f0f1;border-color:var(--main);color:var(--main-deep)}
+
+/* footer */
+footer.site{background:var(--main-deep);color:#c7d9dd;padding:clamp(44px,6vw,72px) 0 26px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:1em}
+footer.site a{color:#c7d9dd;font-size:.9rem;display:block;padding:4px 0;transition:color .2s}
+footer.site a:hover,footer.site a:focus-visible{color:var(--accent);outline:none}
+footer.site p{font-size:.9rem;color:#a9c2c7;max-width:34ch}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:38px;padding-top:20px;
+  font-size:.82rem;color:#8fabb1;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
+}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--main-deep);color:#fff;padding:12px 22px;border-radius:10px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--main-deep);font-size:1.1rem;
+  cursor:pointer;box-shadow:0 6px 18px rgba(18,55,66,.16);z-index:80;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toTop:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* search */
+.search-box{display:flex;gap:10px;max-width:520px;margin-bottom:26px}
+.search-box input{
+  flex:1;padding:11px 16px;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--main);outline-offset:1px;border-color:var(--main)}
+.empty-hint{color:var(--muted);font-size:.92rem;padding:10px 0;display:none}
+.empty-hint.show{display:block}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);padding:10px 6vw 16px;
+    flex-direction:column;display:none;box-shadow:0 14px 24px rgba(18,55,66,.1);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{width:100%}
+  .menu-btn{display:block}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .film{grid-template-columns:1fr auto;gap:8px 12px}
+  .film .year{border-right:0;grid-column:1/-1;font-size:.9rem}
+  .film p{grid-column:1/-1}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top">
+        <span class="mark" aria-hidden="true">精</span>
+        精冻影业
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">菜单</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于公司</a></li>
+        <li><a href="#works">作品矩阵</a></li>
+        <li><a href="#studio">制作能力</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">JINGDONG PICTURES</span>
+          <h1 id="heroTitle">精冻影业：让好故事被更多人看见</h1>
+          <p class="lead">精冻影业是一家以原创影视内容为核心的内容公司，业务覆盖影视投资、剧集开发、电影制作与版权发行。我们相信扎实的剧本、严谨的制作与长期的耐心，是精冻影业持续产出作品的根基。</p>
+          <div class="hero-tags">
+            <span>原创剧集开发</span>
+            <span>院线电影制作</span>
+            <span>版权发行</span>
+            <span>青年导演扶持</span>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-main" href="#works">查看作品矩阵</a>
+            <a class="btn btn-ghost" href="#contact">商务合作洽谈</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="精冻影业制作团队在放映厅内查看影片画面" loading="eager" width="900" height="675">
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>38</b><small>已开发影视项目</small></div>
+        <div class="stat"><b>12</b><small>签约与合作导演</small></div>
+        <div class="stat"><b>6</b><small>年度发行区域</small></div>
+        <div class="stat"><b>9.1</b><small>观众口碑均分</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <span class="eyebrow">关于精冻影业</span>
+      <h2 id="aboutTitle">一家把剧本放在第一位的影视公司</h2>
+      <p class="lead">精冻影业成立于内容行业快速变革的年代。我们没有把资源全部押在单一爆款上，而是选择了一条更慢、更稳的路：建立从故事孵化到成片交付的完整能力。</p>
+
+      <div class="grid grid-3" style="margin-top:32px">
+        <article class="card">
+          <div class="card-body">
+            <span class="tagline">创作理念</span>
+            <h3>故事先行</h3>
+            <p>精冻影业每个项目立项前都要经过至少三轮剧本评估，题材可以不同，但人物必须立得住，情绪必须真诚。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tagline">制作标准</span>
+            <h3>流程可控</h3>
+            <p>从分镜、勘景到后期调色，精冻影业用标准化流程管理制作节点，让创作者有空间，也让预算与周期可控。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tagline">人才策略</span>
+            <h3>长期陪伴</h3>
+            <p>精冻影业与青年导演、编剧保持多年合作，提供开发资金与制作资源，让新人在真实项目中成长。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="quote" style="margin-top:34px">
+        <p>“精冻影业想做的不是一家追逐热点的公司，而是一家十年后仍能拿出作品的公司。”</p>
+        <cite>—— 精冻影业创作中心</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="section section-alt" id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <span class="eyebrow">作品矩阵</span>
+      <h2 id="worksTitle">精冻影业近年出品与发行作品</h2>
+      <p class="lead">以下为精冻影业参与投资、开发或发行的部分项目，涵盖现实题材剧集、类型电影与纪录短片。可按类型筛选查看。</p>
+
+      <div class="filter-bar" role="group" aria-label="作品类型筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="剧集" aria-pressed="false">剧集</button>
+        <button class="chip" data-filter="电影" aria-pressed="false">电影</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录</button>
+      </div>
+
+      <div class="film-list" id="filmList">
+        <article class="film" data-kind="剧集">
+          <div class="year">2026</div>
+          <div>
+            <h3>《长夜将明》</h3>
+            <p>精冻影业出品的十二集现实题材剧集，讲述小城夜班工作者在变动中的选择与坚持。</p>
+          </div>
+          <span class="kind">剧集</span>
+        </article>
+        <article class="film" data-kind="电影">
+          <div class="year">2025</div>
+          <div>
+            <h3>《潮汐之外》</h3>
+            <p>精冻影业联合出品的院线电影，以海滨小镇为背景，讨论亲情与告别的复杂关系。</p>
+          </div>
+          <span class="kind">电影</span>
+        </article>
+        <article class="film" data-kind="剧集">
+          <div class="year">2025</div>
+          <div>
+            <h3>《风起时请回头》</h3>
+            <p>精冻影业开发的都市成长剧集，聚焦三个年轻人在行业变化中的友情与职业选择。</p>
+          </div>
+          <span class="kind">剧集</span>
+        </article>
+        <article class="film" data-kind="电影">
+          <div class="year">2024</div>
+          <div>
+            <h3>《第七个夏天》</h3>
+            <p>精冻影业出品的青春题材电影，以一次返乡旅程串联两代人的记忆与和解。</p>
+          </div>
+          <span class="kind">电影</span>
+        </article>
+        <article class="film" data-kind="纪录">
+          <div class="year">2024</div>
+          <div>
+            <h3>《片场之外》</h3>
+            <p>精冻影业纪录短片计划首部作品，记录剧组幕后工作人员的真实一天。</p>
+          </div>
+          <span class="kind">纪录</span>
+        </article>
+        <article class="film" data-kind="剧集">
+          <div class="year">2023</div>
+          <div>
+            <h3>《候鸟的来信》</h3>
+            <p>精冻影业参与开发的短剧集，八集篇幅讲述跨越十年的异地书信往来。</p>
+          </div>
+          <span class="kind">剧集</span>
+        </article>
+      </div>
+      <p class="empty-hint" id="filmEmpty">暂未找到该类型的作品，请切换其他筛选条件。</p>
+
+      <div class="actions">
+        <button class="act" id="likeBtn" aria-pressed="false">♡ 喜欢精冻影业作品 <span id="likeCount">128</span></button>
+        <button class="act" id="saveBtn" aria-pressed="false">☆ 收藏片单</button>
+        <button class="act" id="shareBtn">↗ 分享本页</button>
+        <button class="act" id="copyBtn">⧉ 复制链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDIO -->
+  <section class="section" id="studio" aria-labelledby="studioTitle">
+    <div class="wrap">
+      <span class="eyebrow">制作能力</span>
+      <h2 id="studioTitle">从一页大纲到成片交付的完整链路</h2>
+      <div class="split" style="margin-top:26px">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="精冻影业后期制作室内景，剪辑师在调色监视器前工作" loading="lazy" width="900" height="720">
+        <div>
+          <h3>精冻影业的四个制作环节</h3>
+          <ul>
+            <li><strong>开发孵化：</strong>编剧团队与外部作者共同打磨故事，平均历时数月完成剧本定稿。</li>
+            <li><strong>筹备与拍摄：</strong>精冻影业采用项目制片人制，统筹勘景、选角、拍摄计划与成本控制。</li>
+            <li><strong>后期制作：</strong>剪辑、声音、调色分阶段验收，保留创作者对内容节奏的主导权。</li>
+            <li><strong>发行与传播：</strong>精冻影业与多区域发行渠道合作，覆盖院线、平台与海外节展。</li>
+          </ul>
+          <p style="color:var(--muted);font-size:.94rem">这套流程让精冻影业在保证创作质量的同时，把项目风险控制在可预期的范围内。对合作方而言，清晰的节点意味着更可靠的交付。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section class="section section-alt" id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <span class="eyebrow">行业观察</span>
+      <h2 id="insightTitle">精冻影业对内容行业的三点判断</h2>
+      <p class="lead">在精冻影业看来，影视行业的竞争正在从流量竞争转向内容质量与运营效率的竞争。以下判断来自公司内部的年度内容复盘。</p>
+
+      <div class="search-box" style="margin-top:26px">
+        <input type="search" id="searchInput" placeholder="搜索观察文章标题，如：剧集、发行" aria-label="搜索行业观察文章">
+      </div>
+
+      <div class="grid grid-2" id="insightGrid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="精冻影业团队在会议室讨论剧集市场趋势" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tagline">市场判断</span>
+            <h3>剧集市场的理性回归</h3>
+            <p>精冻影业观察到，观众对长篇注水内容的耐心正在下降，短而完整的剧集结构更受青睐，这也影响公司的项目长度规划。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="精冻影业发行团队分析院线排片数据" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tagline">发行思考</span>
+            <h3>发行不再只是一次性动作</h3>
+            <p>精冻影业将发行视为长周期运营，从预热、上映到二次传播，都需要原创内容持续供给，而不是上映即结束。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?auto=format&fit=crop&w=800&q=70" alt="精冻影业青年导演在片场与摄影指导沟通" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tagline">人才观察</span>
+            <h3>青年创作者需要真实项目</h3>
+            <p>精冻影业坚持给新人可执行的小体量项目，而不是长期停留在练习阶段。只有进组，能力才会真正沉淀。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?auto=format&fit=crop&w=800&q=70" alt="精冻影业技术团队测试虚拟拍摄与后期流程" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tagline">技术应用</span>
+            <h3>技术为叙事服务</h3>
+            <p>精冻影业引入虚拟拍摄与数字后期工具，但明确一条原则：任何技术选择都必须回答“它是否让故事更清楚”。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="insightEmpty">没有匹配的文章，试试其他关键词。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faqTitle">关于精冻影业的常见疑问</h2>
+      <div style="margin-top:22px;max-width:860px">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">精冻影业主要做哪些类型的影视项目？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>精冻影业以现实题材剧集与类型电影为主，同时开展纪录短片计划。题材可以多样，但公司的立项标准始终围绕人物可信度与故事完整性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向精冻影业提交剧本或项目提案？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>精冻影业设有固定的项目征集窗口，创作者可通过官方合作邮箱提交故事大纲、人物小传与团队介绍。评审周期通常为数周，未通过的项目也会收到反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">精冻影业是否接受品牌方联合投资？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>接受。精冻影业在合规前提下与品牌方开展联合投资与内容合作，合作形式包括联合出品、场景合作与发行资源置换，具体方案按项目单独沟通。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">精冻影业的作品可以在哪些平台观看？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>精冻影业的剧集与纪录短片主要通过主流视频平台发行，院线电影则按档期在各地影院上映。部分作品也会参与国内外电影节展映。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-alt" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <span class="eyebrow">合作联系</span>
+      <h2 id="contactTitle">与精冻影业一起做下一部作品</h2>
+      <div class="grid grid-2" style="margin-top:26px">
+        <div class="card"><div class="card-body">
+          <span class="tagline">项目合作</span>
+          <h3>投资与联合出品</h3>
+          <p>精冻影业欢迎影视基金、平台与品牌方就剧集和电影项目展开合作，从开发早期即可介入。合作邮箱：bd@jingdongpictures.example</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <span class="tagline">创作者通道</span>
+          <h3>剧本与导演提案</h3>
+          <p>精冻影业长期征集原创故事与导演提案，尤其欢迎现实题材与类型融合项目。提交邮箱：story@jingdongpictures.example</p>
+        </div></div>
+      </div>
+      <p style="margin-top:26px;color:var(--muted);font-size:.94rem">办公地址：精冻影业创作中心 · 内容开发部。工作时间：周一至周五 10:00–18:00。我们会在收到材料后尽快回复。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>精冻影业</h3>
+        <p>精冻影业专注原创影视内容开发、制作与发行，以扎实的剧本和可靠的制作流程，持续为观众提供值得回看的作品。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <a href="#about">关于公司</a>
+        <a href="#works">作品矩阵</a>
+        <a href="#studio">制作能力</a>
+        <a href="#insight">行业观察</a>
+      </div>
+      <div>
+        <h3>内容板块</h3>
+        <a href="#works">剧集与电影</a>
+        <a href="#faq">常见问题</a>
+        <a href="#contact">合作联系</a>
+        <a href="#top">返回顶部</a>
+      </div>
+      <div>
+        <h3>关注精冻影业</h3>
+        <a href="#insight">行业观察更新</a>
+        <a href="#works">新片动态</a>
+        <a href="#contact">创作者征集</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 精冻影业 · 保留所有权利</span>
+      <span>精冻影业 · 原创影视内容出品与发行</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "精冻影业",
+  "alternateName": "Jingdong Pictures",
+  "description": "精冻影业是一家专注影视投资、原创剧集开发、电影制作与版权发行的内容公司。",
+  "foundingDate": "2016",
+  "email": "bd@jingdongpictures.example",
+  "knowsAbout": ["影视制作", "剧集开发", "电影发行", "影视投资"],
+  "makesOffer": {
+    "@type": "Offer",
+    "itemOffered": "原创影视内容开发与发行服务"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '关闭' : '菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+    }
+  });
+
+  /* works filter */
+  var chips = document.querySelectorAll('.chip');
+  var films = document.querySelectorAll('#filmList .film');
+  var filmEmpty = document.getElementById('filmEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      films.forEach(function(item){
+        var show = (f === 'all' || item.getAttribute('data-kind') === f);
+        item.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      filmEmpty.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢精冻影业作品 ' : '♡ 喜欢精冻影业作品 ';
+    toast(liked ? '已点赞，感谢支持精冻影业' : '已取消点赞');
+  });
+
+  /* save */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏片单' : '☆ 收藏片单';
+    toast(saved ? '片单已收藏到本地' : '已取消收藏');
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: location.href}).catch(function(){});
+    }else{
+      toast('请使用浏览器菜单分享本页');
+    }
+  });
+
+  /* copy */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    function done(){ toast('链接已复制，欢迎分享精冻影业'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ toast('复制失败，请手动复制地址栏'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ toast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* search */
+  var searchInput = document.getElementById('searchInput');
+  var insightCards = document.querySelectorAll('#insightGrid .card');
+  var insightEmpty = document.getElementById('insightEmpty');
+  searchInput.addEventListener('input', function(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    insightCards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var show = q === '' || text.indexOf(q) !== -1;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    insightEmpty.classList.toggle('show', visible === 0);
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = btn.nextElementSibling;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
